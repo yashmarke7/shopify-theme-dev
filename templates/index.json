@@ -9,17 +9,17 @@
  */
 {
   "sections": {
-    "main": {
-      "type": "header",
-      "settings": {}
-    },
     "hero-banner": {
       "type": "hero-banner",
-      "settings": {}
+      "settings": {
+        "banner": "shopify://shop_images/theme_cover_image.jpg",
+        "heading_text": "Welcome to our store",
+        "description_text": "This the description text for the hero banner",
+        "full_width_section": true
+      }
     }
   },
   "order": [
-    "main",
     "hero-banner"
   ]
 }
